@@ -1,0 +1,89 @@
+ 
+    Breakpoint Nedir ?
+    Breakpoint, bir yazılım programının çalışması sırasında belirli bir noktada durmasını sağlayan ve geliştiricilere 
+    programın iç durumunu inceleme ve hataları tespit etme fırsatı sunan bir araçtır.Bu noktada, geliştirici programın 
+    hafızasını, değişkenlerin değerlerini ve yürütme akışını inceleyebilir. Breakpoint, genellikle geliştiricilerin kodun 
+    belirli bir noktasında programın durmasını ve incelemeyi sürdürmesini sağlayarak adım adım hata ayıklama yapmasına 
+    yardımcı olur.
+
+    Breakpoint Nasıl Kullanılır ?
+    Modern entegre geliştirme ortamları (IDE’ler) ve hata ayıklama araçları, breakpoint’lerin etkin bir şekilde kullanılma
+    sını sağlar. İşte breakpoint kullanımının adımları:
+    Breakpoint Yerleştirme: İlgilendiğiniz kod satırına veya bir fonksiyon çağrısına breakpoint yerleştirin. Bu, programın 
+    belirli bir noktada durmasını sağlar.
+    Programı Çalıştırma: Programınızı normal şekilde çalıştırın. Breakpoint’e ulaşıldığında, program otomatik olarak 
+    duracaktır.
+    Değerleri İnceleme: Program durduğunda, değişkenlerin mevcut değerlerini inceleyebilirsiniz. Bu, programın o anki
+     durumu  hakkında size bilgi verir.
+    Adım Adım İlerleme: Programı adım adım (step-by-step) ilerletebilirsiniz. Bu, programın her adımda ne yaptığını 
+    anlamanıza yardımcı olur. Adım adım ilerleme, hatalı bir kod satırını veya mantık hatasını daha kolay tespit
+     etmenizi sağlar.
+    Hataları Tespit Etme: Programı adım adım ilerlerken, beklenmedik davranışları veya hatalı sonuçları tespit etmek daha 
+    kolay olur. Bu, hataları daha hızlı ve etkili bir şekilde düzeltebilmenizi sağlar.  
+
+
+             let balance = 1000;
+
+    let text = "1-Bakiye Görüntüleme"+ newLine
+    + "2- PAra Çekme" + newLine
+    + "3- Para Yatırma" + newLine
+    + "4- Çıkış" + newLine
+    + "Lütfen bir değer seçiniz..";
+    debugger; ----> bu anahtar sözcüğünü hangi satıra koyarsak o satırdan itibaren step by step çalıştırır.
+
+    let choose = promt(text);
+    switch(choose)
+    {
+        case "1" :
+            alert("Bakiyeniz : " + balance );
+            break;
+
+        case "2" :
+            let  cekilecekTutar = Number(prompt("Çekmek istediğiniz tutarı giriniz: "));  
+            if(cekilecekTutar < balance){
+                balance = balance - cekilecekTutar;
+                alert( "Kalan bakiye : " + balance);
+
+            }else{
+                alert("Bakiyenizden fazla para çekemezsiniz!" + newLine
+                    + "Bakiyeniz: " + balance + " " + "Çekilecek Tutar: " + cekilecekTutar);
+
+            }
+            break;
+
+            case "3" :
+                let yatirilacakTutar = Number(prompt("Yatırılacak tutarı giriniz: "));
+                balance = balance + yatirilacakTutar;
+                alert("Güncel bakiyeniz:" + balance);
+                break;
+
+            case "4" :
+                alert("Sistemden çıkış yapılmıştır...");
+
+            default :   
+            alert("Lütfen 1 ile 4 arasında değer giriniz..");
+            break;
+    }
+
+Tooltip Nedir ?
+Tooltip, kullanıcılara bir kontrol veya öğe hakkında kısa ve açıklayıcı bir metin içeren küçük bir baloncuk veya 
+açıklama kutusu olarak tanımlanabilir. Bu metin, kullanıcının o öğenin ne işe yaradığını, nasıl kullanılacağını veya 
+ne anlama geldiğini anlamasına yardımcı olur. Tooltip’ler, genellikle bir fare imlecini üzerine getirdiğinizde veya 
+dokunduğunuzda otomatik olarak görüntülenir.
+Tooltip Kullanımı:
+Kısa ve Öz Açıklama: Tooltip metni kısa, öz ve anlaşılır olmalıdır. Kullanıcının hızlıca anlayabileceği bir dil 
+kullanılmalıdır.
+Hassas Yerleştirme: Tooltip’ler, ilgili öğenin yanında veya üzerinde belirgin bir şekilde yer almalıdır. Bu, 
+kullanıcının öğe ile tooltip arasındaki ilişkiyi anlamasını kolaylaştırır.
+Zamana Bağlı Görüntüleme: Tooltip’ler genellikle bir öğenin üzerine gelindiğinde veya dokunulduğunda görüntülenir. Bu, 
+kullanıcının bilgiye ihtiyaç duyduğunda ona ulaşmasını sağlar ve arayüzü gereksiz bilgilerle doldurmaz.
+Tutarlılık: Tooltip’lerin tasarımı ve davranışı tutarlı olmalıdır. Kullanıcılar benzer öğeler için aynı davranışı 
+beklerler.
+Özelleştirme:
+ Uygulamanın veya web sitesinin tarzına uygun bir şekilde tooltip’leri özelleştirebilirsiniz. Renkler, 
+fontlar ve animasyonlar ile kullanıcı deneyimini zenginleştirebilirsiniz.
+Sonuç olarak, tooltip’ler kullanıcı deneyimini iyileştirmek ve kullanıcıları rehberlik etmek için etkili bir araçtır.
+ Doğru kullanıldığında, kullanıcıların uygulamanızı veya web sitenizi daha kolay ve etkili bir şekilde kullanmalarına 
+ yardımcı olur.Breakpointler ise programın belirli bir noktada durmasını sağlayan ve geliştiricilere inceleme fırsatı 
+ sunan araçlardır.
+

@@ -1,0 +1,36 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arama uygulaması</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+     <!-- burda genel bir div açıldı -->
+     <!-- Kendi başına görsel bir etkisi yoktur, sadece içine konulan içerikleri bir arada tutar.
+          Görünmez, ama içindekileri organize etmek ve stillendirmek için kullanılır. -->
+     <div>  
+        <!-- burada da formu kapsayan bir div açıldı -->
+        <div class="form-wrapper">
+            <form id="form">
+                <input id="searchInput" type="text" placeholder="Bir şey ara"/>
+                <!-- butonlar içinde ayrı bir div açtık -->
+
+                <div class="button-wrapper">
+                    <button id="searchButton">Ara</button>
+                    <button id="clearButton">Temizle</button>
+                </div>
+            </form>
+        </div>
+        <!-- formu tutan dıv den sonra yenı bır dıv actık, o da gorsellerı tutacak. -->
+
+        <div class="imagelist-wrapper">
+            <!-- Resimlerimizi tutacak alan  -->
+        </div>
+     </div>
+    
+    <script src="app.js"></script> 
+ </body>
+ </html>
